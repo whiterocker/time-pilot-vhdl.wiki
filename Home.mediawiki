@@ -1,5 +1,11 @@
 Welcome to the time-pilot-vhdl wiki!
 
+= Implementation Context =
+* 98.304 MHz master clock
+* VGA video output
+* AC97 audio output
+* discrete control panel I/O
+
 = Major Subsystems =
 
 {|
