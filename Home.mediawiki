@@ -1,10 +1,10 @@
 Welcome to the time-pilot-vhdl wiki!
 
 = Implementation Context =
-* 98.304 MHz master clock
-* VGA video output
-* AC97 audio output
-* discrete control panel I/O
+* 73.728 MHz master clock
+* 24-bit RGB+sync video output
+* 18-bit 48kHz audio output
+* discrete control panel inputs
 
 = Major Subsystems =
 
@@ -13,7 +13,7 @@ Welcome to the time-pilot-vhdl wiki!
 |
 <pre>
 +---------+   +-------+   +-------+
-| Primary |==>| DPRAM |==>| Video |==> screen
+| Primary |==>| DPRAM |==>| Video |==> 24-bit RGB
 |   Z80   |   |       |   |  Gen  |
 +---------+   +-------+   +-------+
    |  ^
@@ -23,7 +23,7 @@ Welcome to the time-pilot-vhdl wiki!
    |
    V
 +---------+   +-------+   +---------+
-|  Audio  |==>| PSG 1 |==>| Filter, |==> speaker
+|  Audio  |==>| PSG 1 |==>| Filter, |==> 18-bit samples
 |   Z80   |==>| PSG 2 |==>|  Mixer  |
 +---------+   +-------+   +---------+
 </pre>
@@ -255,7 +255,7 @@ Welcome to the time-pilot-vhdl wiki!
 | from Z80
 | not connected
 |-
-| nMI
+| nNMI
 | to Z80
 | permanently de-asserted
 |-
