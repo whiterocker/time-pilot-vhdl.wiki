@@ -1,7 +1,7 @@
 Welcome to the time-pilot-vhdl wiki!
 
 = Implementation Context =
-* 73.728 MHz master clock
+* 36.864 MHz master clock
 * 24-bit RGB+sync video output
 * 18-bit 48kHz audio output
 * discrete control panel inputs
